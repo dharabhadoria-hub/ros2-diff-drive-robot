@@ -1,0 +1,15 @@
+patrol_node:
+  ros__parameters:
+    use_sim_time: true
+    loop: true
+    pause_at_waypoint: 2.0
+    set_initial_pose: true     # only correct if robot is at its spawn point
+
+    # x, y, yaw (radians) — one waypoint per line
+    # 0.0 = facing east, 1.57 = north, 3.14 = west, -1.57 = south
+    waypoints: [ 2.2,  0.0,  1.57,
+                 2.2,  2.3,  3.14,
+                -2.2,  2.2, -1.57,
+                -2.2, -2.2,  0.0,
+                 0.0, -2.3,  1.57,
+                 0.0,  0.0,  0.0 ]
